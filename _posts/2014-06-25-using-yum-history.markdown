@@ -18,9 +18,7 @@ To get the history of yum commands use
 yum history
 ```
 
-which will give the output similar to;
-
-![yum history outpu](../images/yum_history.png)
+which will list the past transactions with their ID and date.
 
 Thankfully, from the dates I was able to work out the point that I had done the install. From this point you can look at a specific item, for example;
 
@@ -29,5 +27,3 @@ yum history info 57
 ```
 
 which will return more information about the command
-
-![yum history info for id 5](../images/yum_history_info_57.png)
